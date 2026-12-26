@@ -40,11 +40,11 @@ Unlike a Denial-of-Service (DoS) attack, which typically comes from a single sou
 
 Clone this current repo recursively
 ```sh
-git clone --recurse-submodules https://github.com/qeeqbox/ddos
+git clone --recurse-submodules https://github.com/qeeqbox/ddos-attack
 ```
 Run the webapp using Python
 ```sh
-python3 ddos/vulnerable-web-app/webapp.py
+python3 ddos-attack/vulnerable-web-app/webapp.py
 ```
 Change the max-clients value in the config.xml to 2
 <p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/ddos-attack/main/content/1.png"></p>
