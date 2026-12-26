@@ -1,4 +1,4 @@
-<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/ddos/main/content/ddos.svg"></p>
+<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/ddos-attack/main/content/ddos-attack.svg"></p>
 
 A Distributed Denial-of-Service (DDoS) attack is a cybersecurity threat in which an attacker uses multiple sources to flood a targeted server, application, or network with overwhelming traffic or requests. The goal is to exhaust resources and render services unavailable to legitimate users.
 
@@ -47,11 +47,11 @@ Run the webapp using Python
 python3 ddos/vulnerable-web-app/webapp.py
 ```
 Change the max-clients value in the config.xml to 2
-<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/ddos/main/content/1.png"></p>
+<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/ddos-attack/main/content/1.png"></p>
 Open the webapp stats page in your browser 127.0.0.1:5142/stats
-<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/ddos/main/content/2.png"></p>
+<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/ddos-attack/main/content/2.png"></p>
 Modify the script so that 5 PCs send 1 request sequentially, waiting 2 seconds between each request
-<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/ddos/main/content/3.png"></p>
+<p align="center"> <img src="https://raw.githubusercontent.com/qeeqbox/ddos-attack/main/content/3.png"></p>
 Rut it, all five clients sent the requests simultaneously, but only two successfully received them
 
 ```sh
